@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zangetsu Legacy</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <!-- Left TV Sidebar -->
+    <aside id="sidebar">
+      <div class="brand">Z</div>
+      <nav class="nav-list">
+        <button class="nav-btn focusable active" data-view="home" title="Home">
+          <span class="nav-icon">⌂</span><span class="nav-label">Home</span>
+        </button>
+        <button class="nav-btn focusable" data-view="anime" title="Anime">
+          <span class="nav-icon">✦</span><span class="nav-label">Anime</span>
+        </button>
+        <button class="nav-btn focusable" data-view="movies" title="Movies">
+          <span class="nav-icon">▤</span><span class="nav-label">Movies</span>
+        </button>
+        <button class="nav-btn focusable" data-view="search" title="Search">
+          <span class="nav-icon">⌕</span><span class="nav-label">Search</span>
+        </button>
+        <button class="nav-btn focusable" data-view="library" title="Library">
+          <span class="nav-icon">♡</span><span class="nav-label">Library</span>
+        </button>
+        <button class="nav-btn focusable" data-view="sources" title="Sources">
+          <span class="nav-icon">⊕</span><span class="nav-label">Sources</span>
+        </button>
+        <button class="nav-btn focusable" data-view="settings" title="Settings">
+          <span class="nav-icon">⚙</span><span class="nav-label">Settings</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Main Viewport -->
+    <main id="content"></main>
+  </div>
+
+  <!-- Detail Modal -->
+  <div id="detail-modal" class="overlay hidden">
+    <div class="modal-card">
+      <img id="modal-poster" src="" alt="" />
+      <div class="modal-info">
+        <h1 id="modal-title"></h1>
+        <p id="modal-meta" class="meta-text"></p>
+        <p id="modal-desc"></p>
+        <div class="modal-actions">
+          <button id="btn-play" class="primary-btn focusable">▶ Play</button>
+          <button id="btn-bookmark" class="secondary-btn focusable">+ Watchlist</button>
+          <button id="btn-close-modal" class="secondary-btn focusable">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Video Player -->
+  <div id="player-overlay" class="overlay hidden">
+    <video id="video-player" controls autoplay></video>
+    <div id="player-hud">
+      <span id="player-title"></span>
+      <button id="btn-close-player" class="secondary-btn focusable">✕ Exit Player</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

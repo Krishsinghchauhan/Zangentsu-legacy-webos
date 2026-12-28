@@ -1,0 +1,19 @@
+{
+
+"id": "com.zangetsu.legacy",
+
+"version": "1.0.0",
+
+"vendor": "Zangetsu Legacy",
+
+"type": "web",
+
+"main": "index.html",
+
+"title": "Zangetsu Legacy",
+
+"icon": "icon.png",
+
+"largelcon": "largelcon.png",
+
+"bgColor": "#090a0f }
